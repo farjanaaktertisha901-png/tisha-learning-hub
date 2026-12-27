@@ -2,332 +2,331 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tisha Learning Hub - Learn, Practice, Submit and Grow.">
-  <title>Tisha Learning Hub | Learn & Grow</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tisha Learning Hub - Learn, Practice, Submit and Grow. Free practical learning in Excel, AI, Accounting and Career Development.">
+<title>Tisha Learning Hub | Learn & Grow</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: 'Poppins', 'Hind Siliguri', sans-serif;
-      background: #faf9f3;
-      color: #26382f;
-      line-height: 1.7;
-    }
-
-    header {
-      background: #fff;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      border-bottom: 1px solid #e8eee7;
-    }
-
-    .logo {
-      color: #286447;
-      font-size: 22px;
-      font-weight: 700;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: #35483d;
-      margin-left: 18px;
-      font-size: 14px;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 85px 20px;
-      background: linear-gradient(135deg, #e6f1e5, #f8f5e9);
-    }
-
-    .hero h1 {
-      font-size: clamp(32px, 6vw, 55px);
-      color: #245c40;
-      margin-bottom: 12px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: 10px auto 25px;
-      color: #52675a;
-    }
-
-    .tagline {
-      font-weight: 600;
-      letter-spacing: 2px;
-      color: #387c57;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #286447;
-      color: white;
-      padding: 12px 25px;
-      border-radius: 7px;
-      text-decoration: none;
-      margin: 6px;
-    }
-
-    .btn.secondary {
-      background: transparent;
-      border: 1px solid #286447;
-      color: #286447;
-    }
-
-    section {
-      padding: 65px 8%;
-    }
-
-    .section-title {
-      text-align: center;
-      color: #286447;
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .section-intro {
-      text-align: center;
-      color: #68786d;
-      margin-bottom: 32px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 13px;
-      border: 1px solid #e7eee6;
-      box-shadow: 0 4px 15px rgba(30, 70, 45, 0.05);
-    }
-
-    .card h3 {
-      color: #286447;
-      margin-bottom: 9px;
-    }
-
-    .icon {
-      font-size: 30px;
-      margin-bottom: 10px;
-    }
-
-    .challenge {
-      background: #edf4e9;
-      border-radius: 16px;
-      padding: 35px;
-      text-align: center;
-    }
-
-    .challenge h2 {
-      color: #286447;
-      margin-bottom: 12px;
-    }
-
-    .days {
-      margin: 20px auto;
-      max-width: 600px;
-      text-align: left;
-    }
-
-    .days p {
-      padding: 7px 0;
-      border-bottom: 1px solid #dce8d9;
-    }
-
-    .about {
-      background: #fff;
-    }
-
-    .about-content {
-      max-width: 750px;
-      margin: auto;
-      text-align: center;
-    }
-
-    footer {
-      background: #214b37;
-      color: white;
-      text-align: center;
-      padding: 30px 15px;
-    }
-
-    footer p {
-      margin: 5px;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav a {
-        margin: 5px;
-        display: inline-block;
-      }
-
-      section {
-        padding: 45px 6%;
-      }
-    }
-  </style>
+<style>
+:root {
+  --green:#315d49;
+  --light:#eaf2e9;
+  --cream:#fbf8ef;
+  --gold:#c59b54;
+  --dark:#263b30;
+  --white:#ffffff;
+}
+* {box-sizing:border-box;scroll-behavior:smooth}
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+  line-height:1.7;
+}
+header {
+  background:var(--green);
+  color:white;
+  padding:16px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.logo {font-size:22px;font-weight:bold}
+nav {display:flex;gap:18px;flex-wrap:wrap}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:#f4d69a}
+.hero {
+  text-align:center;
+  padding:75px 20px;
+  background:linear-gradient(135deg,#e4eee2,#fbf8ef);
+}
+.hero h1 {font-size:40px;color:var(--green);margin:0}
+.hero p {max-width:650px;margin:15px auto}
+.btn {
+  display:inline-block;
+  padding:12px 22px;
+  margin:8px 5px;
+  border-radius:7px;
+  text-decoration:none;
+  font-weight:bold;
+  background:var(--green);
+  color:white;
+}
+.btn:hover {background:#244534}
+.btn.gold {background:var(--gold);color:#17291f}
+section {padding:55px 8%;scroll-margin-top:20px}
+.section-title {
+  text-align:center;
+  color:var(--green);
+  font-size:29px;
+  margin-bottom:10px;
+}
+.subtitle {text-align:center;margin-bottom:30px}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card {
+  background:white;
+  padding:23px;
+  border-radius:12px;
+  box-shadow:0 3px 15px #0000000c;
+  border:1px solid #e5e9df;
+}
+.card h3 {color:var(--green);margin-top:0}
+.day {border-left:5px solid var(--gold)}
+.lesson {
+  background:var(--light);
+  padding:18px;
+  border-radius:9px;
+  margin-top:12px;
+}
+.lesson h4 {margin:0;color:var(--green)}
+.steps {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  text-align:center;
+}
+.step {
+  background:white;
+  padding:20px;
+  border-radius:10px;
+}
+.step strong {color:var(--green);font-size:20px}
+.cta {
+  background:var(--green);
+  color:white;
+  text-align:center;
+  border-radius:15px;
+  padding:35px 20px;
+}
+.cta h2 {color:white}
+footer {
+  background:#203d2d;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+footer a {color:#f4d69a}
+.small {font-size:13px;color:#647568}
+@media(max-width:600px) {
+  .hero h1 {font-size:30px}
+  header {justify-content:center}
+  nav {justify-content:center}
+  section {padding:40px 6%}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">🌿 Tisha Learning Hub</div>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#courses">Learn</a>
-      <a href="#challenge">Challenge</a>
-      <a href="#about">About</a>
-    </nav>
-  </header>
+<header>
+  <div class="logo">🌿 Tisha Learning Hub</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#challenge">Excel Challenge</a>
+    <a href="#submit">Submit</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <p class="tagline">LEARN • PRACTICE • SUBMIT • GROW</p>
-      <h1>Welcome to Tisha Learning Hub</h1>
-      <p>
-        A free learning community where we learn new skills,
-        practice with real projects and grow together.
-      </p>
-      <p>একসঙ্গে শিখি, অনুশীলন করি এবং নিজেদের দক্ষতা তৈরি করি।</p>
-      <a href="#courses" class="btn">Explore Learning</a>
-      <a href="#challenge" class="btn secondary">Start Learning</a>
-    </section>
+<main>
 
-    <section id="courses">
-      <h2 class="section-title">Explore Learning Areas</h2>
-      <p class="section-intro">Build practical skills for your future.</p>
+<section class="hero" id="home">
+  <h1>Welcome to Tisha Learning Hub</h1>
+  <p>Learn practical skills, practice with real projects,
+  submit your assignments and grow step by step.</p>
+  <p><strong>Learn • Practice • Submit • Grow</strong></p>
+  <a class="btn" href="#courses">Explore Courses</a>
+  <a class="btn gold" href="https://www.facebook.com/share/g/1JCD1agfDc/" target="_blank">Join Community</a>
+</section>
 
-      <div class="grid">
-        <div class="card">
-          <div class="icon">🤖</div>
-          <h3>AI & Technology</h3>
-          <p>AI tools, prompt engineering and digital skills.</p>
-        </div>
+<section id="courses">
+  <h2 class="section-title">Explore Learning Categories</h2>
+  <p class="subtitle">Build useful skills through practical learning.</p>
 
-        <div class="card">
-          <div class="icon">📊</div>
-          <h3>Data & Analytics</h3>
-          <p>Microsoft Excel, Power BI and data analysis.</p>
-        </div>
+  <div class="grid">
+    <div class="card">
+      <h3>🤖 AI & Technology</h3>
+      <p>Learn AI tools, prompting, productivity and digital skills.</p>
+      <p class="small">Coming soon</p>
+    </div>
+    <div class="card">
+      <h3>📊 Data & Analytics</h3>
+      <p>Learn data organization, analysis, visualization and reporting.</p>
+      <p class="small">Coming soon</p>
+    </div>
+    <div class="card">
+      <h3>🧮 Accounting & Finance</h3>
+      <p>Explore accounting fundamentals, bookkeeping and financial skills.</p>
+      <p class="small">Coming soon</p>
+    </div>
+    <div class="card">
+      <h3>💼 Business Skills</h3>
+      <p>Understand business, communication and practical problem-solving.</p>
+      <p class="small">Coming soon</p>
+    </div>
+    <div class="card">
+      <h3>🎯 Career Development</h3>
+      <p>Prepare for jobs with CV, interview and professional skills.</p>
+      <p class="small">Coming soon</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Practical Projects</h3>
+      <p>Apply your knowledge through real-world projects.</p>
+      <p class="small">Coming soon</p>
+    </div>
+  </div>
+</section>
 
-        <div class="card">
-          <div class="icon">🧮</div>
-          <h3>Accounting & Finance</h3>
-          <p>Accounting, financial analysis and money management.</p>
-        </div>
+<section id="challenge" style="background:#edf3eb">
+  <h2 class="section-title">Excel 7-Day Challenge</h2>
+  <p class="subtitle">Start from the basics and build practical Excel skills.</p>
 
-        <div class="card">
-          <div class="icon">💼</div>
-          <h3>Business Skills</h3>
-          <p>Communication, leadership and problem solving.</p>
-        </div>
+  <div class="grid">
 
-        <div class="card">
-          <div class="icon">🎯</div>
-          <h3>Career Development</h3>
-          <p>CV writing, spoken English and interview preparation.</p>
-        </div>
-
-        <div class="card">
-          <div class="icon">🚀</div>
-          <h3>Practical Projects</h3>
-          <p>Learn by doing real-world tasks and assignments.</p>
-        </div>
+    <div class="card day">
+      <h3>Day 01 — Excel Basics</h3>
+      <p>Understand workbook, worksheet, rows, columns and cells.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Create a table with 20 employees. Add ID, Name and Department.
       </div>
-    </section>
+    </div>
 
-    <section id="challenge">
-      <div class="challenge">
-        <h2>📊 Excel 7-Day Challenge</h2>
-        <p>Start with Excel. Practice every day and build a useful skill.</p>
-
-        <div class="days">
-          <p><strong>Day 1:</strong> Excel Basics & Keyboard Shortcuts</p>
-          <p><strong>Day 2:</strong> Basic Formulas & Functions</p>
-          <p><strong>Day 3:</strong> Data Cleaning & Formatting</p>
-          <p><strong>Day 4:</strong> IF, XLOOKUP & SUMIF</p>
-          <p><strong>Day 5:</strong> Pivot Tables & Charts</p>
-          <p><strong>Day 6:</strong> AI-Assisted Dashboard</p>
-          <p><strong>Day 7:</strong> Power Query & Automation</p>
-        </div>
-
-        <a href="https://www.facebook.com/groups/" class="btn">
-          Join Learning Community
-        </a>
-        <p><small>Learning materials and assignments will be added soon.</small></p>
+    <div class="card day">
+      <h3>Day 02 — Formulas</h3>
+      <p>Learn SUM, AVERAGE, COUNT, MIN and MAX.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Create salary data and calculate total and average salary.
       </div>
-    </section>
+    </div>
 
-    <section>
-      <h2 class="section-title">How We Learn</h2>
-      <p class="section-intro">A simple learning process.</p>
-
-      <div class="grid">
-        <div class="card">
-          <h3>01. Learn</h3>
-          <p>Understand a topic through simple lessons.</p>
-        </div>
-        <div class="card">
-          <h3>02. Practice</h3>
-          <p>Apply what you learn through practical tasks.</p>
-        </div>
-        <div class="card">
-          <h3>03. Submit</h3>
-          <p>Complete assignments and submit your work.</p>
-        </div>
-        <div class="card">
-          <h3>04. Grow</h3>
-          <p>Improve your skills through practice and feedback.</p>
-        </div>
+    <div class="card day">
+      <h3>Day 03 — Data Cleaning</h3>
+      <p>Learn formatting, sorting, filtering and removing duplicates.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Clean a sample employee or sales dataset.
       </div>
-    </section>
+    </div>
 
-    <section class="about" id="about">
-      <div class="about-content">
-        <h2 class="section-title">About Tisha Learning Hub</h2>
-        <p>
-          Tisha Learning Hub is a free learning initiative focused on
-          practical education, digital skills and personal development.
-        </p>
-        <p>
-          This platform is also a journey of learning and sharing.
-          We believe that consistent practice can help everyone grow.
-        </p>
-        <p><strong>Learn together. Practice consistently. Grow confidently.</strong></p>
+    <div class="card day">
+      <h3>Day 04 — Logical Functions</h3>
+      <p>Understand IF, SUMIF and XLOOKUP.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Create a Pass/Fail result sheet and department-wise salary report.
       </div>
-    </section>
-  </main>
+    </div>
 
-  <footer>
-    <h3>Tisha Learning Hub 🌿</h3>
-    <p>Learn • Practice • Submit • Grow</p>
-    <p>Learning together, growing together.</p>
-    <p>© 2026 Tisha Learning Hub. All rights reserved.</p>
-  </footer>
+    <div class="card day">
+      <h3>Day 05 — Pivot Table</h3>
+      <p>Learn Pivot Tables and create charts from data.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Summarize sales by product and create a chart.
+      </div>
+    </div>
+
+    <div class="card day">
+      <h3>Day 06 — Dashboard with AI</h3>
+      <p>Use AI to understand formulas and plan a simple dashboard.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Create a basic sales dashboard. Verify all AI-generated formulas.
+      </div>
+    </div>
+
+    <div class="card day">
+      <h3>Day 07 — Power Query</h3>
+      <p>Understand data import, transformation and refresh.</p>
+      <div class="lesson">
+        <h4>Practice</h4>
+        Combine multiple sample tables using Power Query.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">How Learning Works</h2>
+  <div class="steps">
+    <div class="step">
+      <strong>01</strong>
+      <h3>Learn</h3>
+      <p>Understand concepts step by step.</p>
+    </div>
+    <div class="step">
+      <strong>02</strong>
+      <h3>Practice</h3>
+      <p>Apply what you have learned.</p>
+    </div>
+    <div class="step">
+      <strong>03</strong>
+      <h3>Submit</h3>
+      <p>Upload your completed assignments.</p>
+    </div>
+    <div class="step">
+      <strong>04</strong>
+      <h3>Grow</h3>
+      <p>Improve your skills through consistency.</p>
+    </div>
+  </div>
+</section>
+
+<section id="submit">
+  <div class="cta">
+    <h2>Ready to Submit Your Assignment?</h2>
+    <p>Complete your practice and share your work with Tisha Learning Hub.</p>
+    <a class="btn gold"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSd1ipIqqHBpk5FkF3G0qJRI4KTe8lB-vfHQyndSLusgrDs6hg/viewform"
+       target="_blank" rel="noopener">
+       Submit Your Assignment
+    </a>
+    <p class="small" style="color:#e8eee8">
+      You may need to sign in to Google to upload your file.
+    </p>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Tisha Learning Hub</h2>
+  <div class="card">
+    <p>Tisha Learning Hub is a learning initiative focused on practical,
+    accessible and skill-based education.</p>
+    <p>Our goal is to make learning easier through structured lessons,
+    practice tasks, assignments and real-world projects.</p>
+    <p><strong>Learn something useful. Practice consistently.
+    Build skills for the future.</strong></p>
+  </div>
+</section>
+
+<section style="text-align:center">
+  <h2 class="section-title">Join Our Learning Community</h2>
+  <p>Learn together, share progress and support each other.</p>
+  <a class="btn"
+     href="https://www.facebook.com/share/g/1JCD1agfDc/"
+     target="_blank" rel="noopener">
+     Join Facebook Group
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <h3>Tisha Learning Hub</h3>
+  <p>Learn • Practice • Submit • Grow</p>
+  <p>© 2026 Tisha Learning Hub. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
-
