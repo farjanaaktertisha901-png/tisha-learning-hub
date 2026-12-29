@@ -83,3 +83,40 @@ function explain(m) {
   };
   return known[m] || "সমস্যা: " + m;
 }
+
+
+/* AI Learning Buddy — connects to the existing Supabase Edge Function. */
+async function aiPage() {
+  if (!(await currentUser())) {
+    const askButton = $("ask");
+    if (askButton) askButton.disabled = true;
+    return say("প্রশ্ন করতে আগে লগইন করুন।");
+  }
+  const askButton = $("ask");
+  if (!askButton) return;
+  askButton.onclick = async () => {
+    const question = $("q").value.trim();
+    if (!question) return say("প্রশ্ন লিখুন।");
+    askButton.disabled = true;
+    say("উত্তর খুঁজছি...");
+    $("answer").textContent = "";
+    try {
+      const { data, error } = await db.functions.invoke("rapid-endpoint", { body: { question } });
+      if (error) {
+        const info = await error.context?.json?.().catch(() => null);
+        say(info?.error || "AI সেবা এখন পাওয়া যাচ্ছে না: " + error.message);
+        return;
+      }
+      if (!data || typeof data.answer !== "string") {
+        say("এই মুহূর্তে সঠিক উত্তর পাওয়া যায়নি। পরে আবার চেষ্টা করুন।");
+        return;
+      }
+      say("");
+      $("answer").textContent = data.answer;
+    } catch (error) {
+      say("সংযোগে সমস্যা হয়েছে। কিছুক্ষণ পর আবার চেষ্টা করুন।");
+    } finally {
+      askButton.disabled = false;
+    }
+  };
+}
