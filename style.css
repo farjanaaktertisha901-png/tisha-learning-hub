@@ -1,6 +1,6 @@
 :root{--green:#315d49;--light:#eaf2e9;--cream:#fbf8ef;--gold:#c59b54;--dark:#263b30}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--dark);line-height:1.7}
+body{margin:0;font-family:Arial,"Noto Sans Bengali",sans-serif;background:var(--cream);color:var(--dark);line-height:1.7}
 header{background:var(--green);color:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 .logo{font-size:22px;font-weight:bold;color:#fff;text-decoration:none}
 nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:#f4d69a}
