@@ -120,3 +120,28 @@ async function aiPage() {
     }
   };
 }
+
+async function dashboardPage() {
+  const user = await currentUser();
+  if (!user) {
+    $("dashWelcome").textContent = "অগ্রগতি দেখতে আগে লগইন করুন।";
+    $("lessonRows").innerHTML = '<tr><td colspan="4">আপনার অ্যাকাউন্টে প্রবেশ করুন।</td></tr>';
+    return;
+  }
+  $("dashWelcome").textContent = "স্বাগতম, " + (user.user_metadata?.name || user.email) + "।";
+  const { data, error } = await db.from("progress").select("lesson,completed_at").eq("user_id", user.id);
+  if (error) { say("অগ্রগতি লোড হয়নি: " + error.message); return; }
+  const rows = data || [];
+  const days = [["day1","Excel পরিচিতি ও ডেটা এন্ট্রি"],["day2","Formatting & Basic Formulas"],["day3","SUM, AVERAGE, COUNT"],["day4","IF, SUMIF, COUNTIF"],["day5","Sorting & Filtering"],["day6","Charts & Data Analysis"],["day7","Practical Accounting Project"]];
+  const completed = new Set(rows.filter(x => x.completed_at).map(x => x.lesson));
+  const count = completed.size, pct = Math.round(count / days.length * 100);
+  $("totalLessons").textContent = days.length; $("completedLessons").textContent = count; $("completionRate").textContent = pct + "%";
+  $("progressFill").style.width = pct + "%"; $("progressText").textContent = count + " / " + days.length + " টি লেসন সম্পন্ন";
+  for (const [id,title] of days) {
+    const tr = $("lessonRows").insertRow();
+    tr.insertCell().textContent = id.toUpperCase(); tr.insertCell().textContent = title;
+    tr.insertCell().textContent = completed.has(id) ? "সম্পন্ন" : "বাকি";
+    const link = document.createElement("a"); link.href = id + ".html"; link.textContent = "লেসন খুলুন"; tr.insertCell().append(link);
+  }
+  $("dashLogout").onclick = async () => { await db.auth.signOut(); window.location.href = "login.html"; };
+}
