@@ -19,3 +19,4 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;bord
 label{display:block;margin:6px 0}
 footer{background:#203d2d;color:#fff;text-align:center;padding:25px}
 @media(max-width:600px){h1{font-size:29px}header{justify-content:center}nav{justify-content:center}section{padding:35px 6%}}
+input{display:block;width:100%;max-width:360px;padding:10px;border:1px solid #c9d2c4;border-radius:7px;font:inherit}label input[type=checkbox]{display:inline;width:auto}button.btn{border:0;cursor:pointer;font:inherit;font-weight:bold}[hidden]{display:none!important}

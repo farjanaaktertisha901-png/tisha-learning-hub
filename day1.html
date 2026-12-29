@@ -10,7 +10,7 @@
 <body>
 <header>
   <a class="logo" href="index.html">🌿 Tisha Learning Hub</a>
-  <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="blog.html">Blog</a><a href="library.html">Library</a><a href="about.html">About</a></nav>
+  <nav><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="blog.html">Blog</a><a href="library.html">Library</a><a href="about.html">About</a><a href="login.html">Login</a></nav>
 </header>
 <main>
 <section><div class="wrap">
@@ -43,6 +43,7 @@
     <h3>Check your work</h3>
     <label><input type='checkbox'> I watched the video</label><label><input type='checkbox'> I made the table</label><label><input type='checkbox'> I copied it to a second sheet</label><label><input type='checkbox'> I saved the file with my name</label><label><input type='checkbox'> I submitted the file</label>
   </div>
+  <div class='card center'><button class='btn' id='done'>Mark Day 1 as complete</button><p id='msg' role='status'></p><a href='login.html'>Your account</a></div>
   <p class="center">Next: Day 2, Formatting and Basic Formulas (coming soon)</p>
   <p class="center"><a class="btn" href="index.html">Back to Home</a></p>
 </div></section>
@@ -51,5 +52,6 @@
   <p><strong>Tisha Learning Hub</strong><br>Learn • Practice • Submit • Grow</p>
   <p>© 2026 Tisha Learning Hub. All rights reserved.</p>
 </footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script><script>lessonPage('day1')</script>
 </body>
 </html>
