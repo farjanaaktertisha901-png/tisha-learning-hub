@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tisha Learning Hub - Free Excel lessons with practice files and assignments.">
+<title>Day 1: Excel Basics | Tisha Learning Hub</title>
+<style>
+:root{--green:#315d49;--light:#eaf2e9;--cream:#fbf8ef;--gold:#c59b54;--dark:#263b30}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--dark);line-height:1.7}
+header{background:var(--green);color:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold;color:#fff;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:#f4d69a}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#e4eee2,#fbf8ef)}
+h1{font-size:38px;color:var(--green);margin:0;line-height:1.3}
+h2,h3{color:var(--green)}h3{margin-top:0}
+.center{text-align:center}
+.btn{display:inline-block;padding:12px 22px;margin:8px 5px;border-radius:7px;text-decoration:none;font-weight:bold;background:var(--green);color:#fff}
+.btn:hover{background:#244534}.btn.gold{background:var(--gold);color:#17291f}
+section{padding:45px 8%}.wrap{max-width:900px;margin:auto}
+.card{background:#fff;padding:22px;margin-top:18px;border-radius:12px;border:1px solid #e5e9df}
+.day{border-left:5px solid var(--gold)}
+.list{list-style:none;padding:0}.list li{background:#fff;border:1px solid #e5e9df;border-radius:9px;padding:12px 16px;margin-top:8px}
+video{width:100%;display:block;border-radius:10px;background:#17291f}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #e5e9df}
+label{display:block;margin:6px 0}
+footer{background:#203d2d;color:#fff;text-align:center;padding:25px}
+@media(max-width:600px){h1{font-size:29px}header{justify-content:center}nav{justify-content:center}section{padding:35px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🌿 Tisha Learning Hub</a>
+  <nav><a href="index.html">Home</a><a href="#assignment">Assignment</a></nav>
+</header>
+<main>
+<section><div class="wrap">
+  <h1>Day 1: Excel Basics</h1>
+  <p>After this lesson you can enter data in a table and use basic keyboard shortcuts.</p>
+  <video controls preload="metadata" playsinline>
+    <source src="Tisha_Learning_Hub_Excel_Day1.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+  <div class="card">
+    <h3>Keyboard shortcuts (Windows)</h3>
+    <table><tr><th>Key</th><th>What it does</th></tr><tr><td><strong>Tab</strong></td><td>Move to the next cell on the right</td></tr><tr><td><strong>Enter</strong></td><td>Move to the cell below</td></tr><tr><td><strong>Ctrl + C</strong></td><td>Copy</td></tr><tr><td><strong>Ctrl + V</strong></td><td>Paste</td></tr><tr><td><strong>Ctrl + Z</strong></td><td>Undo</td></tr><tr><td><strong>Ctrl + S</strong></td><td>Save</td></tr><tr><td><strong>Ctrl + A</strong></td><td>Select all</td></tr><tr><td><strong>Ctrl + Arrow</strong></td><td>Jump to the edge of a data block</td></tr></table>
+  </div>
+  <div class="card">
+    <h3>Practice workbook</h3>
+    <a class="btn" href="Tisha_Learning_Hub_Day1_Practice.xlsx" download>Download Workbook</a>
+  </div>
+  <div class="card day" id="assignment">
+    <h3>Day 1 Assignment</h3>
+    <ol>
+      <li>Make a table of 5 students with Name, Roll, Department and Marks.</li>
+      <li>Use Tab and Enter to type the data.</li>
+      <li>Copy the table and paste it into a second sheet.</li>
+      <li>Save the file as YourName_Day1.xlsx.</li>
+    </ol>
+    <a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLSd1ipIqqHBpk5FkF3G0qJRI4KTe8lB-vfHQyndSLusgrDs6hg/viewform" target="_blank" rel="noopener">Submit Assignment</a>
+    <p>You may need to sign in to Google to upload your file.</p>
+  </div>
+  <div class="card">
+    <h3>Check your work</h3>
+    <label><input type='checkbox'> I watched the video</label><label><input type='checkbox'> I made the table</label><label><input type='checkbox'> I copied it to a second sheet</label><label><input type='checkbox'> I saved the file with my name</label><label><input type='checkbox'> I submitted the file</label>
+  </div>
+  <p class="center">Next: Day 2, Formulas (coming soon)</p>
+  <p class="center"><a class="btn" href="index.html">Back to Home</a></p>
+</div></section>
+</main>
+<footer>
+  <p><strong>Tisha Learning Hub</strong><br>Learn • Practice • Submit • Grow</p>
+  <p>© 2026 Tisha Learning Hub. All rights reserved.</p>
+</footer>
+</body>
+</html>

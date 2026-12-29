@@ -1,457 +1,67 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Tisha Learning Hub - Free practical learning in Excel, AI, Accounting and Career Development.">
-<title>Tisha Learning Hub | Learn & Grow</title>
-
+<meta name="description" content="Tisha Learning Hub - Free Excel lessons with practice files and assignments.">
+<title>Tisha Learning Hub | Excel 7-Day Challenge</title>
 <style>
-:root {
-  --green:#315d49;
-  --light:#eaf2e9;
-  --cream:#fbf8ef;
-  --gold:#c59b54;
-  --dark:#263b30;
-  --white:#ffffff;
-}
-* {box-sizing:border-box;scroll-behavior:smooth}
-body {
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:var(--cream);
-  color:var(--dark);
-  line-height:1.7;
-}
-header {
-  background:var(--green);
-  color:white;
-  padding:16px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:12px;
-}
-.logo {font-size:22px;font-weight:bold}
-nav {display:flex;gap:18px;flex-wrap:wrap}
-nav a {color:white;text-decoration:none;font-size:14px}
-nav a:hover {color:#f4d69a}
-.hero {
-  text-align:center;
-  padding:75px 20px;
-  background:linear-gradient(135deg,#e4eee2,#fbf8ef);
-}
-.hero h1 {font-size:40px;color:var(--green);margin:0}
-.hero p {max-width:650px;margin:15px auto}
-.btn {
-  display:inline-block;
-  padding:12px 22px;
-  margin:8px 5px;
-  border-radius:7px;
-  text-decoration:none;
-  font-weight:bold;
-  background:var(--green);
-  color:white;
-}
-.btn:hover {background:#244534}
-.btn.gold {background:var(--gold);color:#17291f}
-section {padding:55px 8%;scroll-margin-top:20px}
-.section-title {
-  text-align:center;
-  color:var(--green);
-  font-size:29px;
-  margin-bottom:10px;
-}
-.subtitle {text-align:center;margin-bottom:30px}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
-}
-.card {
-  background:white;
-  padding:23px;
-  border-radius:12px;
-  box-shadow:0 3px 15px #0000000c;
-  border:1px solid #e5e9df;
-}
-.card h3 {color:var(--green);margin-top:0}
-.day {border-left:5px solid var(--gold)}
-.lesson {
-  background:var(--light);
-  padding:18px;
-  border-radius:9px;
-  margin-top:12px;
-}
-.lesson h4 {margin:0;color:var(--green)}
-.steps {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
-  gap:12px;
-  text-align:center;
-}
-.step {
-  background:white;
-  padding:20px;
-  border-radius:10px;
-}
-.step strong {color:var(--green);font-size:20px}
-.cta {
-  background:var(--green);
-  color:white;
-  text-align:center;
-  border-radius:15px;
-  padding:35px 20px;
-}
-.cta h2 {color:white}
-footer {
-  background:#203d2d;
-  color:white;
-  text-align:center;
-  padding:25px;
-}
-footer a {color:#f4d69a}
-.small {font-size:13px;color:#647568}
-
-/* DAY 1 LESSON */
-.day1-section {
-  background:#edf3eb;
-}
-.day1-container {
-  max-width:900px;
-  margin:auto;
-}
-.video-box {
-  background:#e0eadf;
-  padding:12px;
-  border-radius:15px;
-}
-.video-box video {
-  width:100%;
-  display:block;
-  border-radius:10px;
-  background:#17291f;
-}
-.resource-card {
-  background:white;
-  padding:22px;
-  margin-top:18px;
-  border-radius:12px;
-  border:1px solid #e5e9df;
-}
-.resource-card h3 {
-  color:var(--green);
-  margin-top:0;
-}
-.download-btn {
-  display:inline-block;
-  background:var(--green);
-  color:white;
-  padding:10px 18px;
-  border-radius:7px;
-  text-decoration:none;
-  margin-top:8px;
-  font-weight:bold;
-}
-.download-btn:hover {background:#244534}
-.coming {
-  color:#8a795d;
-  font-size:13px;
-  font-weight:bold;
-}
-@media(max-width:600px) {
-  .hero h1 {font-size:30px}
-  header {justify-content:center}
-  nav {justify-content:center}
-  section {padding:40px 6%}
-}
+:root{--green:#315d49;--light:#eaf2e9;--cream:#fbf8ef;--gold:#c59b54;--dark:#263b30}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--dark);line-height:1.7}
+header{background:var(--green);color:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold;color:#fff;text-decoration:none}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:14px}nav a:hover{color:#f4d69a}
+.hero{text-align:center;padding:60px 20px;background:linear-gradient(135deg,#e4eee2,#fbf8ef)}
+h1{font-size:38px;color:var(--green);margin:0;line-height:1.3}
+h2,h3{color:var(--green)}h3{margin-top:0}
+.center{text-align:center}
+.btn{display:inline-block;padding:12px 22px;margin:8px 5px;border-radius:7px;text-decoration:none;font-weight:bold;background:var(--green);color:#fff}
+.btn:hover{background:#244534}.btn.gold{background:var(--gold);color:#17291f}
+section{padding:45px 8%}.wrap{max-width:900px;margin:auto}
+.card{background:#fff;padding:22px;margin-top:18px;border-radius:12px;border:1px solid #e5e9df}
+.day{border-left:5px solid var(--gold)}
+.list{list-style:none;padding:0}.list li{background:#fff;border:1px solid #e5e9df;border-radius:9px;padding:12px 16px;margin-top:8px}
+video{width:100%;display:block;border-radius:10px;background:#17291f}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid #e5e9df}
+label{display:block;margin:6px 0}
+footer{background:#203d2d;color:#fff;text-align:center;padding:25px}
+@media(max-width:600px){h1{font-size:29px}header{justify-content:center}nav{justify-content:center}section{padding:35px 6%}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="logo">🌿 Tisha Learning Hub</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#courses">Courses</a>
-    <a href="#challenge">Excel Challenge</a>
-    <a href="#day1">Day 1 Lesson</a>
-    <a href="#submit">Submit</a>
-    <a href="#about">About</a>
-  </nav>
+  <a class="logo" href="index.html">🌿 Tisha Learning Hub</a>
+  <nav><a href="#challenge">Excel Challenge</a><a href="day1.html">Day 1</a><a href="#about">About</a></nav>
 </header>
-
 <main>
-
-<!-- HOME -->
-<section class="hero" id="home">
-  <h1>Welcome to Tisha Learning Hub</h1>
-  <p>Learn practical skills, practice with real projects,
-  submit your assignments and grow step by step.</p>
-  <p><strong>Learn • Practice • Submit • Grow</strong></p>
-  <a class="btn" href="#courses">Explore Courses</a>
+<section class="hero">
+  <h1>Learn Excel in 7 Days</h1>
+  <p>Watch the lesson, practise with a real file and submit your assignment.</p>
+  <a class="btn" href="day1.html">Start Day 1</a>
   <a class="btn gold" href="https://www.facebook.com/share/g/1JCD1agfDc/" target="_blank" rel="noopener">Join Community</a>
 </section>
-
-<!-- COURSES -->
-<section id="courses">
-  <h2 class="section-title">Explore Learning Categories</h2>
-  <p class="subtitle">Build useful skills through practical learning.</p>
-
-  <div class="grid">
-    <div class="card">
-      <h3>🤖 AI & Technology</h3>
-      <p>Learn AI tools, prompting, productivity and digital skills.</p>
-      <p class="small">Coming soon</p>
-    </div>
-    <div class="card">
-      <h3>📊 Data & Analytics</h3>
-      <p>Learn data organization, analysis, visualization and reporting.</p>
-      <p class="small">Coming soon</p>
-    </div>
-    <div class="card">
-      <h3>🧮 Accounting & Finance</h3>
-      <p>Explore accounting fundamentals, bookkeeping and financial skills.</p>
-      <p class="small">Coming soon</p>
-    </div>
-    <div class="card">
-      <h3>💼 Business Skills</h3>
-      <p>Understand business, communication and practical problem-solving.</p>
-      <p class="small">Coming soon</p>
-    </div>
-    <div class="card">
-      <h3>🎯 Career Development</h3>
-      <p>Prepare for jobs with CV, interview and professional skills.</p>
-      <p class="small">Coming soon</p>
-    </div>
-    <div class="card">
-      <h3>🚀 Practical Projects</h3>
-      <p>Apply your knowledge through real-world projects.</p>
-      <p class="small">Coming soon</p>
-    </div>
+<section id="challenge"><div class="wrap">
+  <h2 class="center">Excel 7-Day Challenge</h2>
+  <div class="card day">
+    <h3>Day 01 · Excel Basics</h3>
+    <p>Rows, columns, cells and keyboard shortcuts.</p>
+    <a class="btn" href="day1.html">Start Lesson</a>
   </div>
-</section>
-
-<!-- EXCEL CHALLENGE -->
-<section id="challenge" style="background:#edf3eb">
-  <h2 class="section-title">Excel 7-Day Challenge</h2>
-  <p class="subtitle">Start from the basics and build practical Excel skills.</p>
-
-  <div class="grid">
-
-    <div class="card day">
-      <h3>Day 01 — Excel Basics</h3>
-      <p>Understand rows, columns, cells and keyboard shortcuts.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Create and explore a student data table.
-      </div>
-      <a class="download-btn" href="#day1">Start Day 1 Lesson</a>
-    </div>
-
-    <div class="card day">
-      <h3>Day 02 — Formulas</h3>
-      <p>Learn SUM, AVERAGE, COUNT, MIN and MAX.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Create data and calculate totals and averages.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-    <div class="card day">
-      <h3>Day 03 — Data Cleaning</h3>
-      <p>Learn formatting, sorting, filtering and removing duplicates.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Clean a sample dataset.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-    <div class="card day">
-      <h3>Day 04 — Logical Functions</h3>
-      <p>Understand IF, SUMIF and XLOOKUP.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Create a Pass/Fail result sheet.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-    <div class="card day">
-      <h3>Day 05 — Pivot Table</h3>
-      <p>Learn Pivot Tables and create charts from data.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Summarize data and create a chart.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-    <div class="card day">
-      <h3>Day 06 — Dashboard with AI</h3>
-      <p>Use AI to understand formulas and plan a simple dashboard.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Create a basic dashboard and verify formulas.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-    <div class="card day">
-      <h3>Day 07 — Power Query</h3>
-      <p>Understand data import, transformation and refresh.</p>
-      <div class="lesson">
-        <h4>Practice</h4>
-        Combine sample tables using Power Query.
-      </div>
-      <p class="small">Coming soon</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- DAY 1 FULL LESSON -->
-<section class="day1-section" id="day1">
-  <div class="day1-container">
-
-    <h2 class="section-title">Excel for Beginners — Day 1</h2>
-    <p class="subtitle">Basic Excel & Keyboard Shortcuts</p>
-
-    <div class="video-box">
-      <video controls preload="metadata" playsinline>
-        <source src="Tisha_Learning_Hub_Excel_Day1.mp4" type="video/mp4">
-        Your browser does not support video playback.
-      </video>
-    </div>
-
-    <div class="resource-card">
-      <h3>📚 What You Will Learn</h3>
-      <ul>
-        <li>Introduction to Rows, Columns and Cells</li>
-        <li>Using Tab and Enter</li>
-        <li>Copy and Paste — Ctrl+C and Ctrl+V</li>
-        <li>Undo — Ctrl+Z</li>
-        <li>Save — Ctrl+S</li>
-        <li>Select All — Ctrl+A</li>
-        <li>Navigate with Ctrl+Arrow</li>
-      </ul>
-    </div>
-
-    <div class="resource-card">
-      <h3>📊 Practice Workbook</h3>
-      <p>Download the Excel workbook and complete the practical exercises.</p>
-      <a class="download-btn"
-         href="Tisha_Learning_Hub_Day1_Practice.xlsx"
-         download>
-         Download Practice Workbook
-      </a>
-    </div>
-
-    <div class="resource-card">
-      <h3>📄 Windows Keyboard Shortcuts</h3>
-      <p>Learn the important keyboard shortcuts covered in this lesson.</p>
-      <p class="coming">PDF — Coming Soon</p>
-    </div>
-
-    <div class="resource-card">
-      <h3>📝 Day 1 Assignment</h3>
-      <p>Complete the practice tasks and prepare your workbook for submission.</p>
-      <p class="coming">Assignment — Coming Soon</p>
-    </div>
-
-    <div class="resource-card">
-      <h3>✅ Check Your Learning</h3>
-      <p>Review your work and make sure you have completed all the practice tasks.</p>
-      <p class="coming">Answer Guide — Coming Soon</p>
-    </div>
-
-    <div class="resource-card">
-      <h3>🚀 Next Lesson — Day 2</h3>
-      <p>Basic Formula & Functions</p>
-      <p class="coming">Coming Soon</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- HOW LEARNING WORKS -->
-<section>
-  <h2 class="section-title">How Learning Works</h2>
-  <div class="steps">
-    <div class="step">
-      <strong>01</strong>
-      <h3>Learn</h3>
-      <p>Understand concepts step by step.</p>
-    </div>
-    <div class="step">
-      <strong>02</strong>
-      <h3>Practice</h3>
-      <p>Apply what you have learned.</p>
-    </div>
-    <div class="step">
-      <strong>03</strong>
-      <h3>Submit</h3>
-      <p>Upload your completed assignments.</p>
-    </div>
-    <div class="step">
-      <strong>04</strong>
-      <h3>Grow</h3>
-      <p>Improve your skills through consistency.</p>
-    </div>
-  </div>
-</section>
-
-<!-- SUBMIT -->
-<section id="submit">
-  <div class="cta">
-    <h2>Ready to Submit Your Assignment?</h2>
-    <p>Complete your practice and share your work with Tisha Learning Hub.</p>
-    <a class="btn gold"
-       href="https://docs.google.com/forms/d/e/1FAIpQLSd1ipIqqHBpk5FkF3G0qJRI4KTe8lB-vfHQyndSLusgrDs6hg/viewform"
-       target="_blank" rel="noopener">
-       Submit Your Assignment
-    </a>
-    <p class="small" style="color:#e8eee8">
-      You may need to sign in to Google to upload your file.
-    </p>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <h2 class="section-title">About Tisha Learning Hub</h2>
+  <h3 style="margin-top:30px">Coming next</h3>
+  <ul class="list"><li><strong>Day 02</strong> · Formulas: SUM, AVERAGE, COUNT, MIN, MAX</li><li><strong>Day 03</strong> · Data Cleaning: formatting, sorting, filtering, removing duplicates</li><li><strong>Day 04</strong> · Logical Functions: IF, SUMIF, XLOOKUP</li><li><strong>Day 05</strong> · Pivot Table and charts</li><li><strong>Day 06</strong> · Dashboard with AI</li><li><strong>Day 07</strong> · Power Query</li></ul>
+</div></section>
+<section id="about"><div class="wrap">
+  <h2 class="center">About Tisha Learning Hub</h2>
   <div class="card">
-    <p>Tisha Learning Hub is a learning initiative focused on practical,
-    accessible and skill-based education.</p>
-    <p>Our goal is to make learning easier through structured lessons,
-    practice tasks, assignments and real-world projects.</p>
-    <p><strong>Learn something useful. Practice consistently.
-    Build skills for the future.</strong></p>
+    <p>Tisha Learning Hub offers practical lessons with practice tasks and assignments.</p>
+    <p>Learn something useful and practise regularly.</p>
   </div>
-</section>
-
-<section style="text-align:center">
-  <h2 class="section-title">Join Our Learning Community</h2>
-  <p>Learn together, share progress and support each other.</p>
-  <a class="btn"
-     href="https://www.facebook.com/share/g/1JCD1agfDc/"
-     target="_blank" rel="noopener">
-     Join Facebook Group
-  </a>
-</section>
-
+</div></section>
 </main>
-
 <footer>
-  <h3>Tisha Learning Hub</h3>
-  <p>Learn • Practice • Submit • Grow</p>
+  <p><strong>Tisha Learning Hub</strong><br>Learn • Practice • Submit • Grow</p>
   <p>© 2026 Tisha Learning Hub. All rights reserved.</p>
 </footer>
-
 </body>
 </html>
