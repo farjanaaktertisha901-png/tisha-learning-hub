@@ -45,7 +45,18 @@ async function lessonPage(lesson) {
     .eq("user_id", user.id).eq("lesson", lesson).maybeSingle();
   const finished = () => { $("done").hidden = true; say("✅ আপনি এই লেসন শেষ করেছেন।"); };
   if (data && data.completed_at) return finished();
+  const dayOneChecks = document.body.dataset.lesson === "day1"
+    ? [...document.querySelectorAll('#assignment ~ .card input[type="checkbox"]')]
+    : [];
+  const updateDayOneGate = () => {
+    if (dayOneChecks.length) $("done").hidden = !dayOneChecks.every(x => x.checked);
+  };
+  dayOneChecks.forEach(x => x.addEventListener("change", updateDayOneGate));
+  updateDayOneGate();
   $("done").onclick = async () => {
+    if (dayOneChecks.length && !dayOneChecks.every(x => x.checked)) {
+      return say("আগে Day 1-এর সব প্র্যাকটিস চেকলিস্ট সম্পন্ন করুন।");
+    }
     const { error } = await db.from("progress")
       .update({ completed_at: new Date().toISOString() })
       .eq("user_id", user.id).eq("lesson", lesson);
