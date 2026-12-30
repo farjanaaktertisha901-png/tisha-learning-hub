@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Excel-এ Cell Formatting, Number ও Currency Format এবং যোগ, বিয়োগ, গুণ, ভাগের Basic Formula সহজ বাংলায় উদাহরণসহ শিখুন।">
+<meta name="keywords" content="Excel Bangla, Cell Formatting, Basic Formula, Number Format, Currency Format">
+<title>Excel-এ Cell Formatting ও Basic Formula | Tisha Learning Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.article-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0;line-height:1.85}
+.article-card h2{margin-top:0}.formula{display:block;background:#eef8f3;border:1px solid #d6eee2;border-radius:8px;padding:10px 14px;margin:9px 0;font-family:Inter,monospace;font-weight:700;color:#075b45;overflow-wrap:anywhere}
+.article-table{width:100%;border-collapse:collapse;margin:14px 0}.article-table th,.article-table td{border:1px solid var(--line);padding:9px;text-align:left}.article-table th{background:#f2f6f8}
+.article-note{background:#f3f7fc;border-left:4px solid #6b9bd1;padding:12px 15px;border-radius:6px;margin:14px 0}
+@media(max-width:600px){.article-card{padding:16px}.article-table{font-size:13px}.article-table th,.article-table td{padding:7px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Tisha Learning Hub</a>
+  <nav aria-label="প্রধান মেনু"><a href="index.html">হোম</a><a href="courses.html">কোর্স</a><a href="library.html">রিসোর্স</a><a href="blog.html">ব্লগ</a><a href="about.html">আমাদের কথা</a><a href="dashboard.html">Dashboard</a></nav>
+</header>
+<main>
+<section><div class="wrap">
+  <p style="color:#087b5d;font-size:11px;font-weight:800;letter-spacing:1px">EXCEL • BEGINNER GUIDE</p>
+  <h1>Excel-এ Cell Formatting ও Basic Formula: নতুনদের সহজ গাইড</h1>
+  <p>Excel শেখার শুরুতে শুধু ডেটা লিখলেই হয় না—ডেটা সুন্দরভাবে সাজানো এবং সাধারণ হিসাব করা জানতে হয়। এই গাইডে দুটো বিষয়ই ধাপে ধাপে দেখানো হলো।</p>
+
+  <article class="article-card">
+    <h2>১. Cell Formatting কী?</h2>
+    <p>Cell Formatting হলো Excel-এর সেলের লেখা ও সংখ্যাকে পড়তে সহজ এবং গোছানোভাবে উপস্থাপন করার পদ্ধতি। Home tab থেকে Font, Font Size, Bold, Fill Color, Border ও Alignment ব্যবহার করতে পারবেন।</p>
+    <ul>
+      <li>টেবিলের শিরোনাম Bold করুন।</li>
+      <li>প্রয়োজন অনুযায়ী Fill Color ও Border ব্যবহার করুন।</li>
+      <li>কলামের প্রস্থ ঠিক করুন, যাতে লেখা কাটা না যায়।</li>
+      <li>লেখা বা সংখ্যা প্রয়োজনমতো Left, Center বা Right Align করুন।</li>
+    </ul>
+  </article>
+
+  <article class="article-card">
+    <h2>২. Number ও Currency Format</h2>
+    <p>একই সংখ্যাকে ভিন্নভাবে দেখানো যায়। যেমন 1500-কে সাধারণ Number হিসেবে, আবার ৳1,500.00 হিসেবে Currency format-এ দেখাতে পারেন।</p>
+    <p>যে cell বা range পরিবর্তন করবেন সেটি Select করে Home tab-এর Number Format থেকে Number, Date, Percentage, Currency বা Accounting বেছে নিন।</p>
+    <div class="article-note"><strong>মনে রাখুন:</strong> Number Format সাধারণত সেলের মূল মান পরিবর্তন করে না; শুধু স্ক্রিনে সংখ্যাটি কীভাবে দেখা যাবে তা পরিবর্তন করে।</div>
+  </article>
+
+  <article class="article-card">
+    <h2>৩. Basic Formula কীভাবে লিখবেন?</h2>
+    <p>Excel-এর Formula সাধারণত <strong>=</strong> চিহ্ন দিয়ে শুরু হয়। সরাসরি সংখ্যা ব্যবহার করা যায়, তবে cell reference ব্যবহার করলে ডেটা পরিবর্তনের সঙ্গে ফলাফলও আপডেট হয়।</p>
+    <h3>যোগ (Addition)</h3>
+    <span class="formula">=A2+B2</span>
+    <p>A2 ও B2 সেলের মান যোগ করবে।</p>
+    <h3>বিয়োগ (Subtraction)</h3>
+    <span class="formula">=A2-B2</span>
+    <p>A2 থেকে B2-এর মান বিয়োগ করবে।</p>
+    <h3>গুণ (Multiplication)</h3>
+    <span class="formula">=A2*B2</span>
+    <p>A2 ও B2-এর মান গুণ করবে। Excel-এ গুণের চিহ্ন হলো <strong>*</strong>।</p>
+    <h3>ভাগ (Division)</h3>
+    <span class="formula">=A2/B2</span>
+    <p>A2-কে B2 দিয়ে ভাগ করবে। ভাগের ক্ষেত্রে B2-এর মান শূন্য হলে error দেখাবে।</p>
+  </article>
+
+  <article class="article-card">
+    <h2>৪. ছোট একটি বিক্রয় তালিকার উদাহরণ</h2>
+    <p>ধরুন, একটি দোকানের পণ্যের পরিমাণ ও একক মূল্য দেওয়া আছে। মোট মূল্য বের করতে পরিমাণকে একক মূল্য দিয়ে গুণ করতে হবে।</p>
+    <table class="article-table">
+      <thead><tr><th>পণ্য</th><th>পরিমাণ</th><th>একক মূল্য</th><th>মোট মূল্য</th></tr></thead>
+      <tbody>
+        <tr><td>খাতা</td><td>3</td><td>৳40</td><td>৳120</td></tr>
+        <tr><td>কলম</td><td>5</td><td>৳10</td><td>৳50</td></tr>
+        <tr><td>ফাইল</td><td>2</td><td>৳60</td><td>৳120</td></tr>
+      </tbody>
+    </table>
+    <p>যদি B2-তে পরিমাণ এবং C2-তে একক মূল্য থাকে, তাহলে D2-তে লিখুন:</p>
+    <span class="formula">=B2*C2</span>
+    <p>Formula লিখে Enter চাপুন। এরপর Fill Handle টেনে নিচের সারিগুলোতেও Formula প্রয়োগ করতে পারবেন।</p>
+  </article>
+
+  <article class="article-card">
+    <h2>৫. আপনার অনুশীলন</h2>
+    <ol>
+      <li>কমপক্ষে ৫টি পণ্যের নাম, পরিমাণ ও একক মূল্য দিয়ে একটি তালিকা তৈরি করুন।</li>
+      <li>শিরোনাম Bold করুন এবং টেবিলে Border দিন।</li>
+      <li>একক মূল্য ও মোট মূল্যের কলামে Currency Format ব্যবহার করুন।</li>
+      <li>মোট মূল্য বের করতে <strong>=পরিমাণের সেল*একক মূল্যের সেল</strong> ব্যবহার করুন।</li>
+      <li>একটি সেলে যোগ, বিয়োগ ও ভাগের Formula নিজে লিখে পরীক্ষা করুন।</li>
+    </ol>
+    <div class="article-note">ভুল হলে Formula Bar দেখে cell reference ও operator ঠিক আছে কি না যাচাই করুন। প্রতিটি Formula-র শুরুতে = আছে কি না নিশ্চিত করুন।</div>
+  </article>
+
+  <p><a class="btn" href="day2.html">Class 02-এর লেসন শুরু করুন →</a></p>
+  <p><a href="blog.html">← সব ব্লগে ফিরে যান</a></p>
+</div></section>
+</main>
+<footer>
+  <p><strong>Tisha Learning Hub</strong></p>
+  <p>শিখুন • অনুশীলন করুন • এগিয়ে যান</p>
+  <p>© 2026 Tisha Learning Hub. সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+</body>
+</html>
