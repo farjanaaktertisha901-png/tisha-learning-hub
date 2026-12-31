@@ -1,1 +1,45 @@
-<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Formatting & Basic Formulas — Tisha Learning Hub-এর ৭ দিনের Excel কোর্স।"><title>Formatting & Basic Formulas | Tisha Learning Hub</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><style>.lesson-kicker{color:#087b5d;font-size:11px;font-weight:800;letter-spacing:.7px}.lesson-intro{font-size:15px;max-width:760px}.lesson-panel,.lesson-example{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;margin-top:17px}.lesson-panel h2,.lesson-example h2{font-size:19px;margin:0 0 12px}.lesson-list{padding-left:22px;margin:0}.lesson-list li{padding:4px 0;color:#617087}.lesson-example{background:#eef8f3;border-color:#d6eee2}.lesson-example p{color:#365b4c}.lesson-tasks{display:grid;gap:10px}.task-check,.quiz-option{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#fbfcfd;font-weight:500}.task-check input,.quiz-option input{margin-top:5px;accent-color:var(--emerald)}.lesson-quiz{display:grid;gap:12px}.quiz-question{border:1px solid var(--line);border-radius:10px;padding:13px}.quiz-question legend{font-weight:800;color:var(--navy);padding:0 5px}.quiz-option{margin-top:7px;cursor:pointer}.quiz-result{min-height:24px;font-weight:700}.quiz-result.passed{color:#087b5d}.quiz-result.failed{color:#b45309}@media(max-width:650px){.lesson-panel,.lesson-example{padding:17px}.lesson-intro{font-size:13px}}</style></head><body data-lesson="day2"><header><a class="logo" href="index.html">Tisha Learning Hub</a><nav aria-label="প্রধান মেনু"><a href="index.html">হোম</a><a href="courses.html">কোর্স</a><a href="dashboard.html">Dashboard</a><a href="blog.html">ব্লগ</a><a href="library.html">রিসোর্স</a><a href="login.html">লগইন</a></nav></header><main><section><div class="wrap" id="lessonContent"><p>লেসন লোড হচ্ছে...</p></div><div class="wrap"><div class="card center"><button class="btn" id="done" hidden>লেসন সম্পন্ন করেছি</button><p id="msg" role="status"></p><p><a href="courses.html">সব কোর্সে ফিরুন</a> · <a href="dashboard.html">আমার অগ্রগতি</a></p></div></div></section></main><footer><p><strong>Tisha Learning Hub</strong></p><p>শিখুন • অনুশীলন করুন • এগিয়ে যান</p><p>© 2026 Tisha Learning Hub.</p></footer><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script><script src="lesson-content.js"></script><script>lessonPage("day2")</script></body></html>
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Excel Day 2: SUM, AVERAGE, COUNT, MIN ও MAX ফাংশন শিখুন এবং বিক্রির হিসাব অনুশীলন করুন।">
+<title>Day 2: Basic Excel Formulas | Tisha Learning Hub</title>
+<link rel="stylesheet" href="style.css">
+<style>.formula-table{width:100%;border-collapse:collapse}.formula-table th,.formula-table td{padding:10px;border:1px solid #dfe8e2;text-align:left}.formula-table th{background:#eaf6ef}.lesson-note{background:#fff7e7;border:1px solid #f1dfb8;border-radius:12px;padding:16px}.video-pending{background:#eef4fa;border:1px dashed #9aabc0;border-radius:12px;padding:20px;text-align:center}</style>
+</head>
+<body data-lesson="day2">
+<header><a class="logo" href="index.html">🌿 Tisha Learning Hub</a><nav><a href="index.html">হোম</a><a href="courses.html">কোর্স</a><a href="blog.html">ব্লগ</a><a href="library.html">রিসোর্স</a><a href="dashboard.html">Dashboard</a><a href="login.html">লগইন</a></nav></header>
+<main><section><div class="wrap">
+<p style="color:#087b5d;font-weight:800;letter-spacing:1px">EXCEL BEGINNER TO INTERMEDIATE • DAY 02</p>
+<h1>Day 2: Basic Excel Formulas</h1>
+<p>আজ শিখবেন Excel-এর পাঁচটি প্রয়োজনীয় Formula—SUM, AVERAGE, COUNT, MIN ও MAX। এগুলো দিয়ে দোকান বা ছোট ব্যবসার বিক্রির হিসাব দ্রুত করা যায়।</p>
+<div class="card">
+<h2>ক্লাস ২-এর ভিডিও</h2>
+<div class="video-pending"><strong>ভিডিও ফাইল ওয়েবসাইটে যুক্ত করার কাজ বাকি।</strong><p>ক্লাসের লেসন ও অনুশীলন নিচে দেওয়া হলো।</p></div>
+</div>
+<div class="card">
+<h2>পাঁচটি Formula এক নজরে</h2>
+<table class="formula-table"><tr><th>Formula</th><th>কাজ</th><th>উদাহরণ</th></tr>
+<tr><td><strong>SUM</strong></td><td>মোট যোগফল</td><td><code>=SUM(B2:B4)</code></td></tr>
+<tr><td><strong>AVERAGE</strong></td><td>গড় বের করে</td><td><code>=AVERAGE(B2:B4)</code></td></tr>
+<tr><td><strong>COUNT</strong></td><td>সংখ্যা থাকা সেল গোনে</td><td><code>=COUNT(B2:B4)</code></td></tr>
+<tr><td><strong>MIN</strong></td><td>সবচেয়ে ছোট সংখ্যা</td><td><code>=MIN(B2:B4)</code></td></tr>
+<tr><td><strong>MAX</strong></td><td>সবচেয়ে বড় সংখ্যা</td><td><code>=MAX(B2:B4)</code></td></tr></table>
+<p class="lesson-note"><strong>মনে রাখবে:</strong> Formula সবসময় = চিহ্ন দিয়ে শুরু হয়। B2:B4 মানে B2 থেকে B4 পর্যন্ত সেল।</p>
+</div>
+<div class="card">
+<h2>ব্যবহারিক উদাহরণ: দোকানের বিক্রি</h2>
+<table class="formula-table"><tr><th>পণ্যের নাম</th><th>বিক্রি (৳)</th></tr><tr><td>পণ্য ১</td><td>1200</td></tr><tr><td>পণ্য ২</td><td>850</td></tr><tr><td>পণ্য ৩</td><td>1500</td></tr></table>
+<ul class="list"><li>মোট বিক্রি: <code>=SUM(B2:B4)</code> → ৳3,550</li><li>গড় বিক্রি: <code>=AVERAGE(B2:B4)</code> → ৳1,183.33</li><li>সংখ্যার পরিমাণ: <code>=COUNT(B2:B4)</code> → 3</li><li>সর্বনিম্ন বিক্রি: <code>=MIN(B2:B4)</code> → ৳850</li><li>সর্বোচ্চ বিক্রি: <code>=MAX(B2:B4)</code> → ৳1,500</li></ul>
+</div>
+<div class="card day" id="assignment">
+<h2>Day 2 Assignment</h2>
+<ol><li>কমপক্ষে ৫টি পণ্যের নাম ও বিক্রির পরিমাণ দিয়ে একটি টেবিল তৈরি করুন।</li><li>SUM দিয়ে মোট বিক্রি এবং AVERAGE দিয়ে গড় বিক্রি বের করুন।</li><li>COUNT, MIN ও MAX ব্যবহার করে ফলাফল বের করুন।</li><li>ফাইলটি <strong>YourName_Day2.xlsx</strong> নামে সেভ করুন।</li></ol>
+<a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLSd1ipIqqHBpk5FkF3G0qJRI4KTe8lB-vfHQyndSLusgrDs6hg/viewform" target="_blank" rel="noopener">অ্যাসাইনমেন্ট জমা দিন ↗</a>
+<p>জমা দেওয়ার সময় Day 2 উল্লেখ করে Excel ফাইল আপলোড করবেন।</p>
+</div>
+<div class="card"><h2>নিজের অগ্রগতি যাচাই করুন</h2><label><input type="checkbox"> পাঁচটি Formula বুঝেছি</label><label><input type="checkbox"> নিজে বিক্রির টেবিল তৈরি করেছি</label><label><input type="checkbox"> সব Formula প্রয়োগ করেছি</label><label><input type="checkbox"> Assignment জমা দিয়েছি</label></div>
+<div class="card center"><a class="btn" href="day1.html">← Day 1</a> <a class="btn gold" href="courses.html">সব লেসন</a> <a class="btn" href="dashboard.html">Dashboard</a></div>
+</div></section></main>
+<footer><p><strong>Tisha Learning Hub</strong></p><p>শিখুন • অনুশীলন করুন • এগিয়ে যান</p><p>© 2026 Tisha Learning Hub.</p></footer>
+</body></html>
